@@ -126,6 +126,6 @@ menu a.atual {
 }
 
 .botao:haver {
-  background: var(--caixa-dagua);
+background: var(--caixa-dagua);
 
 }
