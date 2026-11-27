@@ -129,12 +129,3 @@ menu a.atual {
   background: var(--caixa-dagua);
 
 }
-
-.secao {
-  margin: 96px;
-}
-
-.titulo-secao {
-  font-size: 64px;
-  margin-bottom: 32px;
-}

@@ -75,23 +75,19 @@ h1, h2, h3 {
 .menu a.atual {
     border-bottom-color: var(--fita);
 }
-
 .rodape {
     margin-top: 120px;
     background-color: var(--tinta);
     color: var(--concreto);
     padding-block: 56px;
 }
-
 .rodape-colunas {
     display: flex;
     gap: 40px;
 }
-
 .rodape-coluna {
     flex: 1;
 }
-
 .rodape h4 {
     font-family: var(--fonte-cartaz);
     font-size: 28px;
